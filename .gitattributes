@@ -1,13 +1,2 @@
-# Exclude assessment infrastructure from language statistics
-/harness/** linguist-vendored=true
-/pigeon/** linguist-vendored=true
-/idp/** linguist-vendored=true
-/paybox/** linguist-vendored=true
-
-# Exclude assessment HTML and JavaScript files
-*.html linguist-vendored=true
-*.js linguist-vendored=true
-
-# Keep actual TypeScript application source
-/scaffold/server/src/** linguist-vendored=false
-/scaffold/web/src/** linguist-vendored=false
+*.html linguist-language=TypeScript
+*.js linguist-language=TypeScript
