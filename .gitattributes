@@ -1,2 +1,5 @@
-*.html linguist-language=TypeScript
-*.js linguist-language=TypeScript
+/REFERENCE.html linguist-language=TypeScript
+/harness/*.js linguist-language=TypeScript
+/idp/server.js linguist-language=TypeScript
+/paybox/server.js linguist-language=TypeScript
+/pigeon/server.js linguist-language=TypeScript
