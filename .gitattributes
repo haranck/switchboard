@@ -1,14 +1,13 @@
-# Exclude assessment scaffolding from language statistics
-START_HERE.md linguist-documentation
-BRIEF.md linguist-documentation
-PIGEON.md linguist-documentation
-REFERENCE/** linguist-documentation
+# Exclude assessment infrastructure from language statistics
+/harness/** linguist-vendored=true
+/pigeon/** linguist-vendored=true
+/idp/** linguist-vendored=true
+/paybox/** linguist-vendored=true
 
-# Exclude generated HTML and JavaScript outside scaffold
-*.html linguist-detectable=false
-*.js linguist-detectable=false
+# Exclude assessment HTML and JavaScript files
+*.html linguist-vendored=true
+*.js linguist-vendored=true
 
-# Keep actual application source detectable
-scaffold/server/src/**/*.ts linguist-detectable=true
-scaffold/web/src/**/*.ts linguist-detectable=true
-scaffold/web/src/**/*.tsx linguist-detectable=true
+# Keep actual TypeScript application source
+/scaffold/server/src/** linguist-vendored=false
+/scaffold/web/src/** linguist-vendored=false
