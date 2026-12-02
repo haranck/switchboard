@@ -1,7 +1,14 @@
+# Exclude assessment scaffolding from language statistics
+START_HERE.md linguist-documentation
+BRIEF.md linguist-documentation
+PIGEON.md linguist-documentation
+REFERENCE/** linguist-documentation
 
-# Detect TypeScript files
-*.ts linguist-language=TypeScript
-*.tsx linguist-language=TypeScript
-
-# Exclude HTML from language statistics
+# Exclude generated HTML and JavaScript outside scaffold
 *.html linguist-detectable=false
+*.js linguist-detectable=false
+
+# Keep actual application source detectable
+scaffold/server/src/**/*.ts linguist-detectable=true
+scaffold/web/src/**/*.ts linguist-detectable=true
+scaffold/web/src/**/*.tsx linguist-detectable=true
