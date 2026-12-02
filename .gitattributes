@@ -1,0 +1,7 @@
+
+# Detect TypeScript files
+*.ts linguist-language=TypeScript
+*.tsx linguist-language=TypeScript
+
+# Exclude HTML from language statistics
+*.html linguist-detectable=false
